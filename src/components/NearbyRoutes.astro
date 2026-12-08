@@ -1,0 +1,49 @@
+---
+import { nearbyPath, places } from '../data/nearby';
+import type { Locale } from '../data/routes';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const en = locale === 'en';
+
+const walk = [
+  'mega-mall-batam-centre',
+  'museum-batam-raja-ali-haji',
+  'masjid-agung-raja-hamidah',
+  'welcome-to-batam',
+];
+const drive = ['masjid-muhammad-cheng-ho', 'pantai-nongsa'];
+const routes = [
+  {
+    slugs: walk,
+    title: en ? 'Walk around Batam Centre' : 'Jalan kaki di Batam Centre',
+    intro: en
+      ? 'Start at the ferry terminal or Mega Mall, then cross towards Dataran Engku Putri. Visit the museum and mosque, and look towards the Bukit Clara lettering from an open public viewpoint.'
+      : 'Mulai dari terminal feri atau Mega Mall, lalu menyeberang menuju Dataran Engku Putri. Kunjungi museum dan masjid, lalu lihat tulisan di Bukit Clara dari titik pandang publik yang terbuka.',
+  },
+  {
+    slugs: drive,
+    title: en ? 'Drive from Batam Centre through Bengkong to Nongsa' : 'Naik kendaraan dari Batam Centre lewat Bengkong ke Nongsa',
+    intro: en
+      ? 'Leave Dataran Engku Putri by car or taxi. Stop at Golden City for Cheng Ho Mosque, then continue to Pantai Nongsa in Sambau. Arrange a pickup for the return trip before leaving the beach drop-off point.'
+      : 'Berangkat dari Dataran Engku Putri dengan mobil atau taksi. Berhenti di Golden City untuk mengunjungi Masjid Cheng Ho, lalu lanjutkan ke Pantai Nongsa di Sambau. Sepakati titik jemput sebelum meninggalkan tempat turun di pantai.',
+  },
+];
+const bySlug = new Map(places.map(place => [place.slug, place]));
+---
+<section id="nearby">
+  <h2>{en ? 'Explore nearby' : 'Jelajahi sekitar'}</h2>
+  {routes.map(route => (
+    <div>
+      <h3>{route.title}</h3>
+      <p>{route.intro}</p>
+      <ol>
+        {route.slugs.map(slug => {
+          const place = bySlug.get(slug);
+          if (!place) throw new Error(`Unknown nearby route stop: ${slug}`);
+          return <li><a href={nearbyPath(locale, slug)}>{place.name}</a><p>{place[locale].intro}</p></li>;
+        })}
+      </ol>
+    </div>
+  ))}
+</section>

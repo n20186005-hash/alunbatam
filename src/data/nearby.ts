@@ -1,4 +1,5 @@
 import type { Locale } from './routes';
+import { eastPlaces } from './nearby-east';
 
 export const nearbyPath = (locale: Locale, slug: string) =>
   locale === 'en' ? `/en/nearby/${slug}/` : `/sekitar/${slug}/`;
@@ -74,7 +75,7 @@ export const places = [
       ['Kementerian Agama — Profil SIMAS', 'https://simas.kemenag.go.id/profil/masjid/01.2.10.06.10.000113'],
       ['Disbudpar Kota Batam — Pembukaan kembali', 'https://disbudpar.batam.go.id/2024/09/18/masjid-agung-raja-hamidah-batam-center-telah-dibuka-kembali-menambah-daya-tarik-wisata-religi/'],
     ],
-    reviews: { score: 4.8, count: 3862, date: '2026-12-06', source: 'Google Maps via Batam.co.id', url: 'https://batam.co.id/tempat/masjid-agung-raja-hamidah/' },
+    reviews: { score: 4.8, count: 3862, date: '2026-12-06', snapshot: true, source: 'Google Maps via Batam.co.id', url: 'https://batam.co.id/tempat/masjid-agung-raja-hamidah/' },
     id: {
       intro: 'Lihat kubah biru bermotif dan halaman Masjid Agung Raja Hamidah di sisi barat kawasan Engku Putri. Sisakan ruang bagi jamaah yang datang untuk salat.',
       managerLabel: 'Pengelola',
@@ -131,7 +132,7 @@ export const places = [
       ['Pemko Batam — Sambut Pendatang dengan Tulisan “Welcome to Batam”', 'https://webarchive.batam.go.id/humas.batam.go.id/01/index.html%3Fp%3D15323.html'],
       ['ANTARA Foto — Rencana pemindahan ikon Kota Batam', 'https://www.antarafoto.com/id/view/2585097/rencana-pemindahan-ikon-kota-batam'],
     ],
-    reviews: { score: 4.5, count: 7042, date: '2026-12-06', source: 'Google Maps via Batam.co.id', url: 'https://batam.co.id/tempat/welcome-to-batam/' },
+    reviews: { score: 4.5, count: 7042, date: '2026-12-06', snapshot: true, source: 'Google Maps via Batam.co.id', url: 'https://batam.co.id/tempat/welcome-to-batam/' },
     id: {
       intro: 'Cari huruf putih Welcome to Batam di lereng Bukit Clara. Tempatkan landmark ini sebagai persinggahan foto saat menjelajahi Batam Centre.',
       managerLabel: 'Pembangun',
@@ -175,4 +176,5 @@ export const places = [
       ],
     },
   },
+  ...eastPlaces,
 ];
