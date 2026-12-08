@@ -1,5 +1,6 @@
 import type { Locale } from './routes';
 import { eastPlaces } from './nearby-east';
+import corridorPlaces from './nearby-corridor.json';
 
 export const nearbyPath = (locale: Locale, slug: string) =>
   locale === 'en' ? `/en/nearby/${slug}/` : `/sekitar/${slug}/`;
@@ -177,4 +178,5 @@ export const places = [
     },
   },
   ...eastPlaces,
+  ...corridorPlaces,
 ];

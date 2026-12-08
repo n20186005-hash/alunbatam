@@ -7,6 +7,7 @@ const { locale } = Astro.props;
 const en = locale === 'en';
 
 const walk = [
+  'batam-centre-ferry-terminal',
   'mega-mall-batam-centre',
   'museum-batam-raja-ali-haji',
   'masjid-agung-raja-hamidah',
@@ -29,6 +30,11 @@ const routes = [
       : 'Berangkat dari Dataran Engku Putri dengan mobil atau taksi. Berhenti di Golden City untuk mengunjungi Masjid Cheng Ho, lalu lanjutkan ke Pantai Nongsa di Sambau. Sepakati titik jemput sebelum meninggalkan tempat turun di pantai.',
   },
 ];
+const routeStops = new Set(routes.flatMap(route => route.slugs));
+const morePlaces = ['Batam Centre', 'Bengkong', 'Nongsa'].map(area => ({
+  area,
+  places: places.filter(place => 'area' in place && place.area === area && !routeStops.has(place.slug)),
+}));
 const bySlug = new Map(places.map(place => [place.slug, place]));
 ---
 <section id="nearby">
@@ -45,5 +51,13 @@ const bySlug = new Map(places.map(place => [place.slug, place]));
         })}
       </ol>
     </div>
+  ))}
+  {morePlaces.map(group => (
+    <details>
+      <summary>{en ? 'More places in' : 'Tempat lain di'} {group.area} ({group.places.length})</summary>
+      <ul>
+        {group.places.map(place => <li><a href={nearbyPath(locale, place.slug)}>{place.name}</a></li>)}
+      </ul>
+    </details>
   ))}
 </section>

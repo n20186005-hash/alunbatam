@@ -13,6 +13,10 @@ const en = locale === 'en';
 const copy = place[locale];
 const map = 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(place.name + ', ' + place.address);
+const placeArea = 'area' in place ? place.area : 'Batam Centre';
+const related = places.filter(other =>
+  other.slug !== place.slug && ('area' in other ? other.area : 'Batam Centre') === placeArea,
+).slice(0, 5);
 const routes = { id: nearbyPath('id', place.slug), en: nearbyPath('en', place.slug) };
 const rating = new Intl.NumberFormat(en ? 'en' : 'id').format(place.reviews.score);
 const reviewCount = new Intl.NumberFormat(en ? 'en' : 'id').format(place.reviews.count);
@@ -24,7 +28,7 @@ const reviewDateLabel = 'snapshot' in place.reviews && place.reviews.snapshot
   : (en ? 'Retrieved' : 'Diakses');
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'TouristAttraction',
+  '@type': 'schemaType' in place ? place.schemaType : 'TouristAttraction',
   name: place.name,
   description: copy.intro,
   url: new URL(routes[locale], Astro.site).href,
@@ -37,7 +41,7 @@ const schema = {
   <main id="main">
     <section class="hero">
       <div>
-        <p class="eyebrow">{'area' in place ? place.area : 'Batam Centre'} · Kepulauan Riau</p>
+        <p class="eyebrow">{placeArea} · Kepulauan Riau</p>
         <h1>{place.name}</h1>
         <p>{copy.intro}</p>
         <p>★ {rating}/5 ({reviewCount}) · <a href="#reviews">{place.reviews.source}</a></p>
@@ -94,7 +98,7 @@ const schema = {
     <section>
       <h2>{en ? 'Sources' : 'Sumber'}</h2>
       <ul>{place.sources.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
-      <ul>{places.filter(other => other.slug !== place.slug).map(other =>
+      <ul>{related.map(other =>
         <li><a href={nearbyPath(locale, other.slug)}>{other.name}</a></li>
       )}</ul>
       <a href={en ? '/en/#nearby' : '/#nearby'}>{en ? 'Explore nearby places' : 'Jelajahi tempat sekitar'}</a>
