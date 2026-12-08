@@ -1,0 +1,104 @@
+---
+import Layout from './Layout.astro';
+import { nearbyPath, places } from '../data/nearby';
+import type { Locale } from '../data/routes';
+
+interface Props {
+  locale: Locale;
+  place: (typeof places)[number];
+}
+
+const { locale, place } = Astro.props;
+const en = locale === 'en';
+const copy = place[locale];
+const map = 'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent(place.name + ', ' + place.address);
+const routes = { id: nearbyPath('id', place.slug), en: nearbyPath('en', place.slug) };
+const rating = new Intl.NumberFormat(en ? 'en' : 'id').format(place.reviews.score);
+const reviewCount = new Intl.NumberFormat(en ? 'en' : 'id').format(place.reviews.count);
+const reviewDate = new Intl.DateTimeFormat(en ? 'en-GB' : 'id-ID', {
+  dateStyle: 'long', timeZone: 'UTC',
+}).format(new Date(place.reviews.date));
+const reviewDateLabel = place.reviews.source.endsWith('Batam.co.id')
+  ? (en ? 'Snapshot' : 'Data per')
+  : (en ? 'Retrieved' : 'Diakses');
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: place.name,
+  description: copy.intro,
+  url: new URL(routes[locale], Astro.site).href,
+  image: new URL(place.image, Astro.site).href,
+  address: place.address,
+  hasMap: map,
+};
+---
+<Layout locale={locale} title={`${place.name} | ${en ? 'Batam Centre visitor guide' : 'Panduan wisata Batam Centre'}`} description={copy.intro} routePair={routes} socialImage={place.image} socialAlt={place.name} mapUrl={map}>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Batam Centre · Kepulauan Riau</p>
+        <h1>{place.name}</h1>
+        <p>{copy.intro}</p>
+        <p>★ {rating}/5 ({reviewCount}) · <a href="#reviews">{place.reviews.source}</a></p>
+        <p>{copy.hours}</p>
+        <a class="button" href={map}>Google Maps ↗</a>
+      </div>
+      <figure>
+        <img src={place.image} alt={place.name} width={place.imageWidth} height={place.imageHeight} fetchpriority="high"/>
+        <figcaption><a href={place.photoSource}>{en ? 'Photo' : 'Foto'} · {place.photoCredit}</a></figcaption>
+      </figure>
+    </section>
+    <section>
+      <h2>{en ? 'Plan your visit' : 'Rencanakan kunjungan'}</h2>
+      <p><strong>{copy.managerLabel}:</strong> {copy.manager}</p>
+      <p>{copy.tips}</p>
+    </section>
+    <section>
+      <h2>{en ? 'What to see' : 'Daya tarik'}</h2>
+      <p>{copy.highlights}</p>
+      <h3>{en ? 'About the site' : 'Tentang tempat ini'}</h3>
+      <p>{copy.about}</p>
+    </section>
+    <section>
+      <h2>{en ? 'Visitor information' : 'Informasi kunjungan'}</h2>
+      <dl>
+        <dt><strong>{en ? 'Address' : 'Alamat'}</strong></dt><dd>{place.address}</dd>
+        <dt><strong>{en ? 'Opening hours' : 'Jam buka'}</strong></dt><dd>{copy.hours}</dd>
+        <dt><strong>{en ? 'Admission' : 'Tiket masuk'}</strong></dt><dd>{copy.admission}</dd>
+      </dl>
+      <h3>{en ? 'Getting there' : 'Cara menuju lokasi'}</h3>
+      <p>{copy.travel}</p>
+    </section>
+    <section>
+      <h2>{en ? 'Suggested route' : 'Rute kunjungan'}</h2>
+      <ol>{copy.route.map(step => <li>{step}</li>)}</ol>
+      <h3>{en ? 'Photo spots' : 'Spot foto'}</h3>
+      <p>{copy.photo}</p>
+      <h3>{en ? 'Where to stay' : 'Saran menginap'}</h3>
+      <p>{copy.stay}</p>
+    </section>
+    <section id="reviews">
+      <h2>{en ? 'Visitor ratings' : 'Penilaian pengunjung'}</h2>
+      <p>{rating}/5 · {reviewCount} {en ? 'ratings' : 'penilaian'} · <a href={place.reviews.url}>{place.reviews.source}</a> · {reviewDateLabel} {reviewDate}</p>
+    </section>
+    <section>
+      <h2>{en ? 'Directions and map' : 'Petunjuk arah dan peta'}</h2>
+      <p>{place.address}</p>
+      <a href={map}>{en ? 'Find this place on Google Maps' : 'Buka lokasi ini di Google Maps'} ↗</a>
+    </section>
+    <section>
+      <h2>{en ? 'Frequently asked questions' : 'Pertanyaan umum'}</h2>
+      {copy.faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+    </section>
+    <section>
+      <h2>{en ? 'Sources' : 'Sumber'}</h2>
+      <ul>{place.sources.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+      <ul>{places.filter(other => other.slug !== place.slug).map(other =>
+        <li><a href={nearbyPath(locale, other.slug)}>{other.name}</a></li>
+      )}</ul>
+      <a href={en ? '/en/#nearby' : '/#nearby'}>{en ? 'Explore nearby places' : 'Jelajahi tempat sekitar'}</a>
+    </section>
+  </main>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}/>
+</Layout>
