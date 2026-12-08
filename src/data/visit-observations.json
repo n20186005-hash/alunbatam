@@ -1,0 +1,322 @@
+{
+  "museum-batam-raja-ali-haji": {
+    "id": {
+      "observation": "Bandingkan tangga dan sumbu tengah fasad dengan susunan galeri di dalam. Pilih satu foto dari masa Riau–Lingga dan satu dari masa pembangunan kota, lalu cari perubahan fungsi kawasan yang dijelaskan pada keterangannya.",
+      "practical": "Jika waktu Anda singkat, mulai dari panel linimasa lalu pilih satu vitrin budaya Melayu sebelum kembali ke alun-alun."
+    },
+    "en": {
+      "observation": "Compare the stair and central axis of the façade with the gallery layout inside. Pick one image from the Riau–Lingga period and one from the city-building era, then use their captions to trace how the area’s role changed.",
+      "practical": "On a short visit, start with the timeline and pick one Malay cultural display before returning to the square."
+    },
+    "photo": {
+      "path": "/images/nearby/museum-batam-raja-ali-haji-interior.webp",
+      "width": 643,
+      "height": 484,
+      "source": "https://disbudpar.batam.go.id/2025/05/27/dprd-batam-berikan-dukungan-penuh-untuk-pengembangan-museum-batam-raja-ali-haji/",
+      "alt": {
+        "id": "Panel sejarah Riau–Lingga di Museum Batam Raja Ali Haji",
+        "en": "Riau–Lingga history display inside Museum Batam Raja Ali Haji"
+      }
+    }
+  },
+  "masjid-agung-raja-hamidah": {
+    "id": {
+      "observation": "Kubah utama dan lengkung pintu membentuk dua lapisan yang berbeda dari depan. Bergeser sedikit ke sisi halaman untuk melihat bagaimana atap yang lebih rendah mengapit bangunan utama.",
+      "practical": "Jika halaman ramai menjelang salat, lanjutkan ke museum lebih dahulu dan kembali setelah jamaah selesai."
+    },
+    "en": {
+      "observation": "The main dome and arched doorways form two distinct layers from the front. Move to one side of the courtyard to see the lower rooflines framing the main building.",
+      "practical": "If the courtyard is busy before prayers, visit the museum first and return after worshippers have left."
+    },
+    "photo": {
+      "path": "/images/nearby/masjid-agung-raja-hamidah-interior.webp",
+      "width": 700,
+      "height": 393,
+      "source": "https://disbudpar.batam.go.id/2024/09/18/masjid-agung-raja-hamidah-batam-center-telah-dibuka-kembali-menambah-daya-tarik-wisata-religi/",
+      "alt": {
+        "id": "Interior Masjid Agung Raja Hamidah dengan mihrab dan mimbar",
+        "en": "Prayer hall of Masjid Agung Raja Hamidah with the mihrab and pulpit"
+      }
+    }
+  },
+  "welcome-to-batam": {
+    "id": {
+      "observation": "Huruf-huruf besar disusun menyusuri Bukit Clara agar terbaca dari kawasan kedatangan. Bandingkan tampilan barisan huruf dari titik pandang dekat alun-alun dengan siluet lereng dari sekitar masjid.",
+      "practical": "Jika huruf terhalang bangunan, ubah sudut dari trotoar atau ruang publik terbuka dan hindari berhenti di tepi lajur kendaraan."
+    },
+    "en": {
+      "observation": "The letters run along Bukit Clara so they can be read from the arrival district. Compare the lettering from a viewpoint near the square with the hillside silhouette from the mosque area.",
+      "practical": "If buildings block the lettering, change your angle from a sidewalk or open public space and avoid stopping beside moving lanes."
+    }
+  },
+  "mega-mall-batam-centre": {
+    "id": {
+      "observation": "Dari sisi terminal tampak fungsi jembatan sebagai penghubung dua bangunan. Di dalam mal, atrium menjadi patokan untuk membaca posisi pintu, eskalator, dan lantai tujuan.",
+      "practical": "Jika waktu sebelum feri terbatas, pilih satu lantai dan catat akses kembali ke jembatan sebelum berbelanja."
+    },
+    "en": {
+      "observation": "From the terminal side you can see how the bridge joins the two buildings. Inside, the atrium helps you locate entrances, escalators and the floor you need.",
+      "practical": "If you are short on time before a ferry, choose one floor and note the way back to the bridge before shopping."
+    }
+  },
+  "masjid-muhammad-cheng-ho": {
+    "id": {
+      "observation": "Amati lapisan atap dari sisi halaman, lalu cari aksara Arab di bidang depan. Kedua unsur itu terlihat lebih jelas jika Anda membandingkan sudut depan dan sudut serong.",
+      "practical": "Jika melanjutkan ke Nongsa, gunakan titik jemput yang sama di Golden City agar pengemudi tidak berhenti di gerbang wahana lain."
+    },
+    "en": {
+      "observation": "Look at the roof tiers from the courtyard edge, then find the Arabic script on the front. Comparing a straight-on view with an oblique angle makes both details easier to see.",
+      "practical": "For Nongsa, use the same pickup point in Golden City so the driver does not stop at another attraction gate."
+    }
+  },
+  "pantai-nongsa": {
+    "id": {
+      "observation": "Garis pasir kering menunjukkan jalur paling mudah untuk berjalan, sedangkan perahu dekat pantai memberi skala pada pandangan ke selat. Lihat bagaimana batas air berubah selama kunjungan.",
+      "practical": "Simpan pin pintu masuk sebelum turun dan kembali melalui jalur yang sama saat air mulai naik."
+    },
+    "en": {
+      "observation": "The dry sand shows the easiest walking line, while inshore boats give the view across the strait a sense of scale. Notice how the waterline moves during your visit.",
+      "practical": "Save the entrance pin before getting out and return along the same path if the tide starts rising."
+    }
+  },
+  "maha-vihara-duta-maitreya": {
+    "id": {
+      "observation": "Lihat bagaimana bukaan lebar pada fasad menghubungkan graha dengan pelataran. Gunakan patung di area terbuka sebagai titik orientasi sebelum bertanya tentang akses ruang altar.",
+      "practical": "Jika salah satu graha sedang dipakai, tetap di pelataran dan lanjutkan setelah mendapat arahan pengurus."
+    },
+    "en": {
+      "observation": "See how the wide façade openings connect the halls to the courtyard. Use statues in open areas as landmarks before asking about altar access.",
+      "practical": "If a hall is in use, stay in the courtyard and continue when the committee directs you."
+    }
+  },
+  "one-batam-mall": {
+    "id": {
+      "observation": "Gunakan sisi atrium untuk melihat bagaimana koridor di lantai berbeda saling terhubung. Catat posisi lobi tempat turun karena pintu keluar terdekat belum tentu menuju titik jemput Anda.",
+      "practical": "Untuk kunjungan satu lantai, tentukan tujuan dari direktori lobi sebelum naik eskalator."
+    },
+    "en": {
+      "observation": "Look across the atrium to see how corridors on different floors connect. Note your arrival lobby because the closest exit may lead away from your pickup point.",
+      "practical": "For a one-floor visit, choose an outlet from the lobby directory before taking the escalator."
+    }
+  },
+  "padang-golf-sukajadi": {
+    "id": {
+      "observation": "Dari clubhouse, perhatikan bagaimana kolam dan tepian fairway membentuk garis pandang permainan. Kartu lapangan membantu membaca posisi air yang tersembunyi dari tee.",
+      "practical": "Untuk rombongan dengan kemampuan berbeda, tanyakan pilihan tee dan urutan start saat memesan."
+    },
+    "en": {
+      "observation": "From the clubhouse, look at how ponds and fairway edges shape the view down the course. The scorecard helps you spot water that is hidden from the tee.",
+      "practical": "For a group of mixed abilities, ask about tee options and starting order when booking."
+    }
+  },
+  "batam-centre-ferry-terminal": {
+    "id": {
+      "observation": "Dari luar bangunan, cari jembatan menuju Mega Mall serta akses utama penumpang. Susun perpindahan dari area kota ke lobi berdasarkan dua titik ini.",
+      "practical": "Jika dijemput, sepakati sisi terminal atau sisi mal sebelum menyeberang jembatan agar kendaraan menuju titik yang tepat."
+    },
+    "en": {
+      "observation": "From outside, identify the bridge to Mega Mall and the main passenger entrance. Use these two points to orient yourself between the city and the terminal hall.",
+      "practical": "For a pickup, agree on the terminal side or mall side before crossing the bridge so the driver goes to the right spot."
+    }
+  },
+  "masjid-al-kaffah-legenda-malaka": {
+    "id": {
+      "observation": "Teras berfungsi sebagai ruang peralihan antara jalan lingkungan dan ruang salat. Perhatikan bagaimana arus jamaah melalui pintu, lalu pilih sisi yang tidak mengganggu akses.",
+      "practical": "Jika ada kegiatan lingkungan, pilih waktu lain untuk kunjungan arsitektur agar akses jamaah tetap lancar."
+    },
+    "en": {
+      "observation": "The porch forms a transition between the neighbourhood street and the prayer hall. Watch how worshippers move through the entrance and stand to one side.",
+      "practical": "If a community gathering is under way, choose another time to look at the architecture so worshippers have clear access."
+    }
+  },
+  "mal-botania-2": {
+    "id": {
+      "observation": "Perhatikan hubungan pintu depan dengan koridor menuju bioskop dan layanan publik. Gunakan petunjuk lantai untuk membedakan antrean layanan dari pintu pertokoan.",
+      "practical": "Jika Anda datang untuk urusan administrasi, pisahkan waktu antre dari waktu makan atau menonton."
+    },
+    "en": {
+      "observation": "Notice how the main entrance connects to the corridors for the cinema and public services. Use the floor signs to distinguish service queues from shop entrances.",
+      "practical": "If you are visiting for paperwork, allow separate time for queues and for dining or a film."
+    }
+  },
+  "mega-wisata-ocarina": {
+    "id": {
+      "observation": "Perhatikan bagaimana sumbu jalan taman berakhir pada pesisir dan gunakan bianglala untuk mempertahankan orientasi. Dari jalur aman, bandingkan skala wahana dengan ruang terbuka tepi air.",
+      "practical": "Jika wahana pilihan berhenti beroperasi, tanyakan loket tentang alternatif sebelum membeli karcis tambahan."
+    },
+    "en": {
+      "observation": "Notice how the park paths lead towards the shore and use the Ferris wheel to stay oriented. From a safe path, compare the scale of rides with the open waterfront.",
+      "practical": "If your chosen ride is not operating, ask the ticket desk about alternatives before buying anything extra."
+    }
+  },
+  "batam-zoo-paradise": {
+    "id": {
+      "observation": "Di setiap kandang, perhatikan lokasi tempat teduh dan cara jalur pengunjung dipisahkan dari ruang satwa. Berhenti di titik pandang yang ditandai agar anak dapat melihat tanpa menyentuh pagar.",
+      "practical": "Jika satwa sedang bersembunyi, lanjutkan ke kandang berikutnya dan kembali jika rute memungkinkan."
+    },
+    "en": {
+      "observation": "At each enclosure, note where animals can find shade and how the visitor path is kept separate. Use marked viewpoints so children can see without touching the barrier.",
+      "practical": "If an animal is taking shelter, continue to the next enclosure and return later if the route allows."
+    }
+  },
+  "miniature-house-indonesia": {
+    "id": {
+      "observation": "Lihat bentuk atap terlebih dahulu, lalu periksa bagaimana tiang, tangga dan lantai disusun. Bandingkan dua rumah yang berdekatan untuk membedakan ciri arsitekturnya.",
+      "practical": "Gunakan tulisan di papan model sebagai acuan saat mencatat daerah asalnya."
+    },
+    "en": {
+      "observation": "Start with the roof profile, then study how the stilts, stairs and floor fit together. Compare two nearby houses to pick out their architectural differences.",
+      "practical": "Use each model’s label when noting its region of origin."
+    }
+  },
+  "dinos-gate": {
+    "id": {
+      "observation": "Bandingkan posisi kepala, panjang ekor dan skala replika dari jalur pengunjung. Pendamping dapat memilih replika statis terlebih dahulu sebelum mengajak anak mendekati atraksi bersuara.",
+      "practical": "Tetapkan titik temu dekat loket sebelum keluarga memilih wahana yang berbeda."
+    },
+    "en": {
+      "observation": "Compare the replicas’ head positions, tail lengths and scale from the visitor path. Start with static models before taking children closer to noisy attractions.",
+      "practical": "Agree on a meeting point near the ticket desk before family members choose different rides."
+    }
+  },
+  "tering-bay-country-club": {
+    "id": {
+      "observation": "Bandingkan sudut dari tee dan dari tepi clubhouse untuk melihat perubahan elevasi dan penempatan bunker. Peta lapangan memudahkan membaca rintangan sebelum memulai putaran.",
+      "practical": "Jika hanya menemani pemain, tanyakan area menunggu sebelum ikut kendaraan lapangan."
+    },
+    "en": {
+      "observation": "Compare views from the tee and clubhouse edge to see changes in elevation and bunker placement. The course map helps you identify hazards before your round.",
+      "practical": "If you are accompanying a player, ask where to wait before joining any course transport."
+    }
+  },
+  "golden-prawn-933": {
+    "id": {
+      "observation": "Perhatikan atap tinggi di atas ruang makan dan arah meja menghadap perairan. Tata ruang tersebut memberi sudut pandang berbeda antara area pintu masuk dan meja di sisi air.",
+      "practical": "Untuk makan bersama, sepakati anggaran dan porsi sebelum staf menimbang hasil laut."
+    },
+    "en": {
+      "observation": "Look at the high roof over the dining area and the orientation of tables towards the water. The entrance and waterside tables give different views of the building.",
+      "practical": "For a shared meal, agree on a budget and portion size before the seafood is weighed."
+    }
+  },
+  "golden-city-go-kart": {
+    "id": {
+      "observation": "Dari tempat penonton, cari titik masuk pit, rangkaian tikungan, dan batas antara jalur pembalap dan area tunggu. Biarkan petugas mengatur perpindahan peserta.",
+      "practical": "Jika anggota rombongan tidak ikut berkendara, sepakati titik temu di luar area pit sebelum sesi dimulai."
+    },
+    "en": {
+      "observation": "From the spectator area, find the pit entrance, the sequence of bends and the boundary between the track and waiting area. Follow staff directions when moving between zones.",
+      "practical": "If anyone in the group is not driving, agree to meet outside the pit area before the session."
+    }
+  },
+  "belalang-adventure": {
+    "id": {
+      "observation": "Amati bagaimana menara, jalur peserta, dan area tunggu ditempatkan secara terpisah. Gunakan titik briefing untuk mengenali lokasi kegiatan dan petugas pendamping.",
+      "practical": "Jika membagi rombongan menjadi dua kegiatan, catat waktu selesai dan sepakati satu titik kumpul."
+    },
+    "en": {
+      "observation": "See how the tower, participant routes and waiting areas are kept separate. Use the briefing point to identify where each activity starts and who supervises it.",
+      "practical": "If the group splits between activities, note the finish times and choose one meeting point."
+    }
+  },
+  "infinity-beach-club": {
+    "id": {
+      "observation": "Dari area dek, lihat cara kolam, tempat duduk dan jalur pelayanan disusun terhadap garis pantai. Pilih meja berdasarkan teduh, akses ke kolam dan jarak dari acara.",
+      "practical": "Untuk kunjungan tanpa berenang, tanyakan tempat duduk yang tersedia sebelum membeli paket kolam."
+    },
+    "en": {
+      "observation": "From the deck, see how the pools, seating and service paths are arranged along the shore. Choose a table based on shade, pool access and proximity to events.",
+      "practical": "For a visit without swimming, ask about seating before buying pool access."
+    }
+  },
+  "pantai-bale-bale": {
+    "id": {
+      "observation": "Bandingkan naungan pondok pantai dengan tepian mangrove yang mengikuti pasang. Dengan tetap di jalur pengunjung, amati akar yang terlihat di batas lumpur dan air.",
+      "practical": "Jika ingin menggabungkan pantai dan kegiatan kampung, pesan kegiatan terlebih dahulu lalu gunakan waktu sisanya untuk berjalan di pesisir."
+    },
+    "en": {
+      "observation": "Compare the shade of the beach shelters with the tidal mangrove edge. From the visitor path, look for exposed roots where the mud meets the water.",
+      "practical": "To combine the beach with a village activity, book the activity first and use the remaining time for a shoreline walk."
+    }
+  },
+  "nongsapura-ferry-terminal": {
+    "id": {
+      "observation": "Dari akses umum, perhatikan bentuk atap dan kanopi yang menandai pintu penumpang. Ikuti papan operator untuk berpindah dari area kendaraan ke loket.",
+      "practical": "Jika hendak berkunjung ke pesisir setelah tiba, gunakan nama terminal lengkap saat mengatur kendaraan."
+    },
+    "en": {
+      "observation": "From the public approach, look for the roof and canopy marking the passenger entrance. Use operator signs to get from the vehicle area to the ticket counter.",
+      "practical": "For a coastal visit after arrival, use the full terminal name when arranging transport."
+    }
+  },
+  "montigo-resorts-nongsa": {
+    "id": {
+      "observation": "Perhatikan susunan vila bercat putih dari lereng menuju laut. Teras pada tingkat berbeda membuat pandangan dari vila di atas berbeda dari pandangan di tepi air.",
+      "practical": "Saat memilih vila, cocokkan kebutuhan mobilitas dengan lokasi unit dan tanyakan kendaraan internal resor."
+    },
+    "en": {
+      "observation": "Notice how the white villas step down the slope towards the sea. Terraces at different levels give upper villas a different view from the waterfront.",
+      "practical": "When choosing a villa, match its location to your mobility needs and ask about internal resort transport."
+    }
+  },
+  "masjid-tanjak": {
+    "id": {
+      "observation": "Dari pelataran, cari titik lipatan dan puncak miring yang membentuk siluet tanjak. Sudut serong memperlihatkan perbedaan antara bentuk atap dan badan ruang salat.",
+      "practical": "Jika menyisipkan kunjungan sebelum penerbangan, pisahkan waktu di masjid dari waktu check-in bandara."
+    },
+    "en": {
+      "observation": "From the courtyard, look for the folds and slanting peak that form the tanjak silhouette. An oblique view distinguishes the roof shape from the prayer hall below.",
+      "practical": "If visiting before a flight, budget mosque time separately from airport check-in time."
+    }
+  },
+  "nongsa-point-marina": {
+    "id": {
+      "observation": "Bangunan resor mengikuti cekungan marina. Dari sisi darat yang dibuka untuk tamu, lihat perbedaan antara akses pejalan kaki, deret tambatan, dan jalur kerja dermaga.",
+      "practical": "Untuk foto kapal saat makan, tanyakan meja dengan pandangan marina saat membuat reservasi."
+    },
+    "en": {
+      "observation": "The resort buildings follow the curve of the marina. From the open shore, distinguish guest walkways, rows of berths and working dock access.",
+      "practical": "For boat views over a meal, ask for a marina-facing table when booking."
+    }
+  },
+  "turi-beach-resort": {
+    "id": {
+      "observation": "Ikuti garis antara bangunan resor dan pesisir untuk melihat bagaimana jalur tamu bertemu titik pandang dermaga. Pandangan menyilang pantai memperlihatkan hubungan keduanya.",
+      "practical": "Jika cuaca menutup jalur dermaga, pilih titik pandang dari area tamu di darat."
+    },
+    "en": {
+      "observation": "Follow the edge between the buildings and shore to see where guest paths meet jetty viewpoints. A view across the beach shows how they fit together.",
+      "practical": "If weather closes the jetty, look for an open viewpoint from the resort’s land-side guest areas."
+    }
+  },
+  "palm-springs-golf": {
+    "id": {
+      "observation": "Perhatikan transisi dari area clubhouse yang terlindung ke fairway terbuka. Arah angin dapat terasa berbeda pada lubang yang menghadap laut.",
+      "practical": "Jika mengejar jadwal feri, pilih paket putaran yang menyisakan waktu transfer dari clubhouse ke terminal."
+    },
+    "en": {
+      "observation": "Notice the transition from the sheltered clubhouse area to the open fairway. Wind can feel different on holes facing the sea.",
+      "practical": "If you have a ferry to catch, choose a round that leaves transfer time from the clubhouse to the terminal."
+    }
+  },
+  "tamarin-golf-footgolf": {
+    "id": {
+      "observation": "Perhatikan bentang lapangan dan posisi jalur yang ditetapkan untuk kegiatan pilihan Anda. Minta petugas menunjukkan batas antara kelompok golf dan footgolf sebelum mulai.",
+      "practical": "Untuk kunjungan kelompok, sepakati satu kegiatan saat reservasi agar perlengkapan dan titik mulai jelas."
+    },
+    "en": {
+      "observation": "Look at the terrain and the route marked for your chosen activity. Ask staff to show you where golf and footgolf groups separate before starting.",
+      "practical": "For a group, agree on the activity when booking so equipment and starting points are clear."
+    }
+  },
+  "batam-view-beach-resort": {
+    "id": {
+      "observation": "Papan nama di lobi menjadi titik orientasi dari jalur kendaraan. Setelah check-in, lihat cara ruang tamu dan jalur terbuka mengarah ke sisi pesisir.",
+      "practical": "Jika datang dari Nongsapura, cocokkan jadwal jemput dengan waktu sandar, bukan jam berangkat dari pelabuhan asal."
+    },
+    "en": {
+      "observation": "The lobby sign is a landmark from the vehicle approach. After check-in, see how guest areas and open paths lead towards the coast.",
+      "practical": "If arriving from Nongsapura, match pickup time to the ferry’s arrival rather than its departure from the origin port."
+    }
+  }
+}
